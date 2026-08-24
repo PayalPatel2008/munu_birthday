@@ -1,0 +1,612 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   FIRST PAGE
+========================= */
+
+.first-page {
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+
+    color: white;
+
+    background:
+        radial-gradient(circle at top, #ffb6cb, transparent 40%),
+        linear-gradient(135deg,
+        #18000b,
+        #4b071f,
+        #150009);
+}
+
+.lights {
+
+    position: absolute;
+
+    top: 25px;
+
+    width: 100%;
+
+    text-align: center;
+
+    font-size: 28px;
+
+    letter-spacing: 15px;
+
+    animation: sparkle 1.5s infinite alternate;
+}
+
+.card {
+
+    max-width: 650px;
+
+    width: 95%;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background: rgba(20, 0, 10, 0.7);
+
+    border: 2px solid #ff4f91;
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 0 20px #ff4f91,
+        0 0 50px rgba(255, 20, 100, 0.5);
+
+    backdrop-filter: blur(8px);
+}
+
+.cake {
+
+    font-size: 75px;
+
+    animation:
+        bounce 1s infinite alternate;
+}
+
+.card h1 {
+
+    font-size: 50px;
+
+    margin: 20px 0;
+
+    color: #ffb6d0;
+}
+
+.card h1 span {
+
+    color: #ff4f91;
+
+    font-style: italic;
+}
+
+.card h2 {
+
+    color: #ff8bb5;
+
+    margin-bottom: 25px;
+}
+
+.card p {
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    margin: 15px 0;
+}
+
+.love {
+
+    display: inline-block;
+
+    margin-top: 15px;
+
+    padding: 12px 25px;
+
+    border: 2px solid #ff4f91;
+
+    border-radius: 20px;
+
+    color: #ffb6d0;
+
+    font-weight: bold;
+
+    box-shadow: 0 0 15px #ff4f91;
+}
+
+
+/* =========================
+   NEXT BUTTON
+========================= */
+
+.next-btn,
+.celebrate-btn {
+
+    display: inline-block;
+
+    text-decoration: none;
+
+    margin-top: 25px;
+
+    padding: 16px 32px;
+
+    border-radius: 40px;
+
+    background:
+        linear-gradient(45deg,
+        #ff2868,
+        #ff709e);
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 7px 20px rgba(220, 20, 90, 0.4),
+        0 0 20px rgba(255, 50, 120, 0.5);
+
+    transition: 0.3s;
+}
+
+.next-btn:hover,
+.celebrate-btn:hover {
+
+    transform: scale(1.1);
+
+    box-shadow:
+        0 0 30px #ff4f91;
+}
+
+
+/* =========================
+   SECOND PAGE
+========================= */
+
+.memories {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px 20px;
+
+    background:
+        radial-gradient(circle at top left,
+        #fff,
+        transparent 30%),
+        linear-gradient(135deg,
+        #ffe7ef,
+        #fff7fa,
+        #ffd6e5);
+
+    color: #701b39;
+}
+
+.memory-card {
+
+    width: 95%;
+
+    max-width: 800px;
+
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background:
+        rgba(255,255,255,0.85);
+
+    border: 3px solid #ff9fba;
+
+    border-radius: 35px;
+
+    box-shadow:
+        0 10px 40px rgba(180,40,90,0.2),
+        inset 0 0 30px rgba(255,150,180,0.2);
+}
+
+.flowers {
+
+    font-size: 40px;
+}
+
+.memory-card h1 {
+
+    font-size: 48px;
+
+    color: #b52658;
+
+    font-style: italic;
+
+    margin: 15px 0;
+}
+
+.memory-card h2 {
+
+    color: #d34b73;
+
+    font-size: 20px;
+}
+
+.heart-line {
+
+    margin: 20px;
+
+    color: #ff4f91;
+}
+
+
+/* PHOTOS */
+
+.photos {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    margin: 30px 0;
+
+    flex-wrap: wrap;
+}
+
+.photo {
+
+    width: 180px;
+
+    height: 160px;
+
+    background: #ffe0ea;
+
+    border: 7px solid white;
+
+    box-shadow:
+        0 5px 20px rgba(100,0,40,0.2);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    transform: rotate(-2deg);
+}
+
+.photo:nth-child(2) {
+
+    transform: rotate(2deg);
+}
+
+.photo:nth-child(3) {
+
+    transform: rotate(-1deg);
+}
+
+.photo img {
+    width: 100%;
+    height: 115px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #701b39;
+    font-weight: bold;
+}
+
+/* YEARS */
+
+.years {
+
+    text-align: left;
+
+    display: inline-block;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+
+/* MESSAGE */
+
+.message {
+
+    max-width: 650px;
+
+    margin: 25px auto;
+
+    padding: 25px;
+
+    border: 2px dashed #ff719a;
+
+    border-radius: 20px;
+
+    background:
+        rgba(255,240,246,0.8);
+
+    line-height: 1.7;
+}
+
+.message h3 {
+
+    color: #d6275d;
+
+    font-size: 25px;
+
+    margin: 15px 0;
+}
+
+
+/* =========================
+   THIRD PAGE
+========================= */
+
+.celebration {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 30px;
+
+    background:
+        radial-gradient(circle,
+        #8b003c,
+        #250010 60%,
+        #050005);
+
+    color: white;
+}
+
+.celebrate-content {
+
+    position: relative;
+
+    z-index: 10;
+
+    max-width: 700px;
+}
+
+.balloons {
+
+    font-size: 55px;
+
+    margin-bottom: 20px;
+}
+
+.celebrate-content h1 {
+
+    font-size: 55px;
+
+    color: #ff8bb5;
+
+    text-shadow:
+        0 0 10px #ff4f91,
+        0 0 30px #ff4f91;
+}
+
+.celebrate-content h2 {
+
+    font-size: 70px;
+
+    color: #ff4f91;
+
+    text-shadow:
+        0 0 15px #ff4f91,
+        0 0 40px #ff0066;
+}
+
+.years-title {
+
+    margin: 25px auto;
+
+    padding: 15px 30px;
+
+    display: inline-block;
+
+    background: #c9004c;
+
+    border-radius: 20px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 0 20px #ff2868;
+}
+
+.big-cake {
+
+    font-size: 130px;
+
+    animation:
+        bounce 1s infinite alternate,
+        rotate 3s infinite linear;
+}
+
+.celebrate-content p {
+
+    font-size: 22px;
+
+    line-height: 1.6;
+
+    margin: 20px;
+}
+
+.final-love {
+
+    font-size: 32px;
+
+    color: #ff9fc0;
+
+    text-shadow:
+        0 0 20px #ff4f91;
+}
+
+.final-message {
+
+    margin-top: 20px;
+
+    font-size: 20px;
+
+    color: #ffd1df;
+}
+
+
+/* FIREWORKS */
+
+.firework {
+
+    position: absolute;
+
+    font-size: 100px;
+
+    animation:
+        fireworks 2s infinite alternate;
+}
+
+.firework.one {
+
+    top: 10%;
+
+    left: 10%;
+}
+
+.firework.two {
+
+    top: 15%;
+
+    right: 10%;
+
+    animation-delay: 1s;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes bounce {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes sparkle {
+
+    from {
+        opacity: 0.5;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fireworks {
+
+    from {
+        transform: scale(0.7);
+    }
+
+    to {
+        transform: scale(1.3);
+    }
+}
+
+@keyframes rotate {
+
+    from {
+        transform: rotate(-5deg);
+    }
+
+    to {
+        transform: rotate(5deg);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .card h1,
+    .memory-card h1 {
+
+        font-size: 38px;
+    }
+
+    .celebrate-content h1 {
+
+        font-size: 38px;
+    }
+
+    .celebrate-content h2 {
+
+        font-size: 50px;
+    }
+
+    .big-cake {
+
+        font-size: 90px;
+    }
+
+    .photo {
+
+        width: 140px;
+
+        height: 130px;
+    }
+}
